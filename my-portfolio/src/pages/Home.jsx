@@ -6,6 +6,7 @@ import MyApproach from "../components/MyApproach";
 import Experience from "../components/Experience";
 import CallToActionBanner from "../components/CallToActionBanner";
 import Basit from "../assets/OffBas.JPG";
+import NBasit from "../assets/OffBassN.jpeg"
 
 function Home() {
   return (
@@ -16,9 +17,9 @@ function Home() {
         <div className="relative shrink-0 ">
           <div className="w-40 h-40 sm:w-48 sm:h-48 md:w-56 md:h-56 border-2 border-emerald-500/30 overflow-hidden rounded-2xl shadow-xl shadow-emerald-900/10 bg-white">
             <img
-              src={Basit}
+              src={NBasit}
               alt="Mustapha AbdulBasit Olamide"
-              className="w-full h-full object-cover"
+              className="w-full h-full object-cover [image-rendering:high-quality]"
             />
           </div>
 
