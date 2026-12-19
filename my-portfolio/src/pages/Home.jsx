@@ -6,7 +6,7 @@ import MyApproach from "../components/MyApproach";
 import Experience from "../components/Experience";
 import CallToActionBanner from "../components/CallToActionBanner";
 import Basit from "../assets/OffBas.JPG";
-import NBasit from "../assets/OffBassN.jpeg"
+import NBasit from "../assets/OffBassN.jpeg";
 
 function Home() {
   return (
@@ -52,8 +52,15 @@ function Home() {
           {/* Subtitle */}
           <p className="mt-3 text-slate-600 text-base sm:text-lg lg:text-xl max-w-xl font-normal">
             Frontend Engineer{" "}
-            <span className="text-emerald-600 font-semibold">||</span> Project
+            <span className="text-emerald-600 font-semibold">&</span> Project
             Manager
+          </p>
+
+          <p className="mt-3 text-base sm:text-sm lg:text-lg max-w-xl font-normal">
+            I build responsive web applications, integrate APIs, and lead
+            digital projects from planning to deployment. My experience spans
+            fintech, enterprise software, business websites, and digital
+            operations.
           </p>
 
           {/* Call To Action Buttons */}
